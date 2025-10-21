@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb.config;
+package org.soujava.demos.hotels.config;
 
 import org.eclipse.jnosql.communication.Settings;
 import org.eclipse.jnosql.databases.mongodb.communication.MongoDBDocumentConfiguration;

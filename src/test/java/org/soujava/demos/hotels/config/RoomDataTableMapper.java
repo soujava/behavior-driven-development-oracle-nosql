@@ -1,11 +1,11 @@
-package org.soujava.demos.mongodb.config;
+package org.soujava.demos.hotels.config;
 
 import io.cucumber.java.DataTableType;
 import jakarta.enterprise.context.ApplicationScoped;
-import org.soujava.demos.mongodb.document.CleanStatus;
-import org.soujava.demos.mongodb.document.Room;
-import org.soujava.demos.mongodb.document.RoomStatus;
-import org.soujava.demos.mongodb.document.RoomType;
+import org.soujava.demos.hotels.CleanStatus;
+import org.soujava.demos.hotels.Room;
+import org.soujava.demos.hotels.RoomStatus;
+import org.soujava.demos.hotels.RoomType;
 
 import java.util.Map;
 

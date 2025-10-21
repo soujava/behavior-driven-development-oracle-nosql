@@ -1,11 +1,10 @@
-package org.soujava.demos.mongodb;
+package org.soujava.demos.hotels;
 
 
 import io.cucumber.java.Before;
 import io.cucumber.java.en.*;
 import jakarta.enterprise.context.ApplicationScoped;
 import org.assertj.core.api.Assertions;
-import org.soujava.demos.mongodb.document.*;
 
 import jakarta.inject.Inject;
 import java.util.List;

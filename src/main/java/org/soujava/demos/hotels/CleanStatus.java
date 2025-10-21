@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb.document;
+package org.soujava.demos.hotels;
 
 public enum CleanStatus {
     CLEAN,

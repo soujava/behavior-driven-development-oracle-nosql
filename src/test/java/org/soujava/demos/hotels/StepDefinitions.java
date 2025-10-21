@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb;
+package org.soujava.demos.hotels;
 
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -6,7 +6,6 @@ import io.cucumber.java.en.When;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import org.assertj.core.api.Assertions;
-import org.soujava.demos.mongodb.document.RoomRepository;
 
 @ApplicationScoped
 public class StepDefinitions {

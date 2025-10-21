@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb.config;
+package org.soujava.demos.hotels.config;
 
 import jakarta.annotation.Priority;
 import jakarta.enterprise.context.ApplicationScoped;

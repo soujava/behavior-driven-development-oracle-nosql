@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb.config;
+package org.soujava.demos.hotels.config;
 
 import io.cucumber.core.backend.ObjectFactory;
 import org.jboss.weld.environment.se.Weld;

@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb.document;
+package org.soujava.demos.hotels;
 
 import jakarta.data.repository.Query;
 import jakarta.data.repository.Repository;

@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb;
+package org.soujava.demos.hotels;
 
 import org.junit.jupiter.api.Test;
 

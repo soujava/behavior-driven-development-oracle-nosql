@@ -1,4 +1,4 @@
-package org.soujava.demos.mongodb;
+package org.soujava.demos.hotels;
 
 import org.junit.platform.suite.api.ConfigurationParameter;
 import org.junit.platform.suite.api.IncludeEngines;
@@ -10,8 +10,8 @@ import static io.cucumber.junit.platform.engine.Constants.PLUGIN_PROPERTY_NAME;
 
 @Suite
 @IncludeEngines("cucumber")
-@SelectPackages("org.soujava.demos.mongodb")
+@SelectPackages("org.soujava.demos.hotels")
 @ConfigurationParameter(key = PLUGIN_PROPERTY_NAME, value = "pretty")
-@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "org.soujava.demos.mongodb")
+@ConfigurationParameter(key = GLUE_PROPERTY_NAME, value = "org.soujava.demos.hotels")
 public class RunCucumberTest {
 }
