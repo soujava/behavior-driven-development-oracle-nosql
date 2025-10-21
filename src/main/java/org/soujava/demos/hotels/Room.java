@@ -1,10 +1,8 @@
 package org.soujava.demos.hotels;
 
 import jakarta.nosql.Column;
-import jakarta.nosql.Convert;
 import jakarta.nosql.Entity;
 import jakarta.nosql.Id;
-import org.eclipse.jnosql.databases.mongodb.mapping.ObjectIdConverter;
 
 import java.util.Objects;
 
@@ -12,7 +10,6 @@ import java.util.Objects;
 public class Room {
 
     @Id
-    @Convert(ObjectIdConverter.class)
     private String id;
 
     @Column
